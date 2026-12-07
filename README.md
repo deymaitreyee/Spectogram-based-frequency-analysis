@@ -69,8 +69,8 @@ The model scripts use cached spectrograms to avoid regenerating them for every r
 - Per-window results and source data are deliberately excluded from this repository package to avoid accidental release of potentially restricted/site-specific material.
 - Computation time and memory improvements versus direct time-series or deterministic threshold baselines have **not** been benchmarked.
 
-## Sharing and licensing
+### License
 
-No open-source licence is included in this preparation package. Add one **only after confirming permission and ownership of the code**, including contributions from any collaborators or institutions. A public GitHub repository does not itself grant unrestricted reuse rights.
+This repository is licensed under the MIT License. The source code may be used, modified and redistributed under the terms specified in the [LICENSE](LICENSE) file.
 
-Before release: verify raw-data access, inspect scripts for local paths, test a clean run, finalise repository citation metadata and check whether all exact data files are included in the public collection.
+The licence applies to the repository's software and does not alter the terms governing the original PGFD dataset, which is hosted separately on Figshare.
