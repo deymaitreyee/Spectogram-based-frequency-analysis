@@ -1,0 +1,7 @@
+# Update title/authors/URL with the final manuscript and repository details before publication.
+cff-version: 1.2.0
+message: "If you use this software, please cite the corresponding research paper and the data descriptor."
+title: "Spectrogram-based grid frequency event classification with micro-PMU measurements"
+type: software
+authors:
+  - name: "Research authors (replace with final author list)"

@@ -1,0 +1,29 @@
+# Private or large measurements, manifests, sample-level outputs and image cache
+*.parquet
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+spectrogram_cache/
+spectrogram_images/
+rare_event_revision/
+leakage_free_revision/
+label_strategy_comparison/
+frequency_arrays/
+**/window_manifest.csv
+**/reference_threshold_events.csv
+**/*_test_predictions.csv
+**/*_window_labels.csv
+**/all_selected_window_labels.csv
+# Python, editors and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+.spyproject/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
