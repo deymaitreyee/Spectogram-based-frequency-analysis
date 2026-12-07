@@ -19,8 +19,6 @@ The class labels describe **threshold-defined frequency deviations**, not indepe
 - `scripts/revision_common.py`: shared training and evaluation functions.
 - `scripts/train_resnet18.py`, `scripts/train_vgg19.py`, `scripts/train_customcnn.py`: three independent CNN training entrypoints.
 - `scripts/recalculate_event_evaluation.py`: grouping-sensitivity and one-to-one retrospective event-alarm matching.
-- `results/summary`: aggregated class counts, confusion matrices and model summaries, **not** the original measurements.
-- `results/figures`: an example publication figure generated from the summary matrices.
 
 ## Environment
 
